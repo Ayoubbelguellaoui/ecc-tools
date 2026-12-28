@@ -37,6 +37,8 @@ void register_ista(py::module& m)
   m.def("is_model_ready", isModelReady);
   m.def("is_timing_ready", isTimingReady);
   m.def("sta_clock_graph", staClockGraph);
+  m.def("sdc_trace_json", sdcTraceJson);
+  m.def("sdc_model_json", sdcModelJson);
 }
 
 }  // namespace python_interface
