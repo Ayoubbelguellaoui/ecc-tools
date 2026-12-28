@@ -50,12 +50,12 @@
 #include "SdcCommand.hpp"
 #include "SdcReader.hpp"
 #include "SdcTraceJson.hpp"
-#include "sdc/SdcModelDump.hpp"
 #include "SdfWriter.hpp"
 #include "TimingAnalyzer.hpp"
 #include "TimingReporter.hpp"
 #include "Utility.hpp"
 #include "idm.h"
+#include "sdc/SdcModelDump.hpp"
 #include "sdc/TimingClock.hpp"
 #include "sdc/TimingPortConstraint.hpp"
 
