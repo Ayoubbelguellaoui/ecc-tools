@@ -7,6 +7,7 @@
 
 #include "ClockTreeData.hpp"
 #include "TimingData.hpp"
+#include "TimingSlackData.hpp"
 
 namespace ista {
 #define STAI (ista::STAInterface::getInst())
@@ -54,6 +55,12 @@ class STAInterface
   std::string exportSdcTraceJson();
   // [C] what iSTA kept: the retained constraint model, without write_sdc text.
   std::string exportSdcModelJson();
+
+  // Per-path slack with its point decomposition (plan TA-1). Requires a
+  // completed runSTA(). The numbers come from the analyzer's own TimingPath, not
+  // from a report rendering, and the points let a check verify the path
+  // decomposition rather than only its sum.
+  std::vector<TimingSlackData> exportSlackData();
 
  private:
   static STAInterface* _sta_interface_instance;
